@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Tra My Jewelry - Cửa hàng bán trang sức uy tín</title>
+        <link rel="stylesheet" href="./css/style.css">
+        <link rel="stylesheet" href="./css/grid.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    </head>
+    <body>
+        <div class="overlay" id="overlay" onclick="hidenavbar ()"></div>
+        <div class="navbar-mobile" >
+            <i class="fa-solid fa-bars icon-bar" onclick="hidenavbar ()"></i>
+            <i class="fa-solid fa-magnifying-glass icon-search-mobile"onclick="hidesearch ()"></i>
+            <ul class="navbar-moblie__list" id="navbar-mobile">
+                <div class="logo-navbar">
+                    <i class="fa-solid fa-angle-left" onclick="hidenavbar ()"></i>
+                    <img src="./image/logo.png" alt="">
+                    <i class="fa-solid fa-x" onclick="hidenavbar ()"></i>
+                </div>
+                <li class="navbar-moblie__list-item"><a href="#">Về chúng tôi</a></li>
+                <li class="navbar-moblie__list-item"><a href="#">Bộ sưu tập</a><i class="fa-solid fa-plus toggle" onclick="changicon(this)" ></i></li>
+                <span class="submenu" onclick="changicon(this)">BST nhẫn cầu hôn You are my present</span>
+                <span class="submenu" onclick="changicon(this)">Nhẫn cưới</span>
+                <span class="submenu" onclick="changicon(this)">Dây chuyền tỏ tình</span>
+                <span class="submenu" onclick="changicon(this)">Trang sức Vàng 24K</span>
+                <span class="submenu" onclick="changicon(this)">Summer Collection</span>
+                <li class="navbar-moblie__list-item"><a href="#">Sản phẩm</i></a><i class="fa-solid fa-plus toggle" onclick="changicon2(this)" ></i></li>
+                <span class="submenu2" onclick="changicon2(this)">Trang sức</span>
+                <span class="submenu2"  onclick="changicon2(this)">Trang sức cô dâu</span>
+                <span class="submenu2"  onclick="changicon2(this)">Nhẫn cưới</span>
+                <span class="submenu2"  onclick="changicon2(this)">Nhẫn cầu hôn</span>
+                <span class="submenu2"  onclick="changicon2(this)">Quà tặng</span>
+                <li class="navbar-moblie__list-item"><a href="#">Tin tức</i></a><i class="fa-solid fa-plus toggle" onclick="changicon3(this)" ></i></li>
+                <span class="submenu3" onclick="changicon3(this)">Tin khuyến mãi</span>
+                <span class="submenu3"  onclick="changicon3(this)">Blog trang sức</span>
+                <span class="submenu3"  onclick="changicon3(this)">Báo chí nói gì về chúng tôi</span>
+                <span class="submenu3"  onclick="changicon3(this)">Tuyển dụng</span>
+                <li class="navbar-moblie__list-item"><a href="#">Dịch vụ</i></a><i class="fa-solid fa-plus toggle" onclick="changicon4(this)" ></i></li>
+                <span class="submenu4" onclick="changicon4(this)">Tổng hợp chính sách</span>
+                <span class="submenu4"  onclick="changicon4(this)">Chính sách thu đổi</span>
+                <span class="submenu4"  onclick="changicon4(this)">Chính sách giao hàng</span>
+                <span class="submenu4"  onclick="changicon4(this)">Chính sách bảo hành</span>
+                <span class="submenu4"  onclick="changicon4(this)">Thiệp cưới online</span>
+                <li class="navbar-moblie__list-item"><a href="#">Giá vàng hôm nay</a></li>
+            </ul>
+            <div class="logo">
+                <img src="./image/logo.png" alt="">
+            </div>
+            <div class="bag">
+                <a href="#"><i class="fa-solid fa-bag-shopping"></i></a>
+                <div class="cout">
+                    <span>0</span>
+                </div>
+            </div>
+            <a href="#"><i class="fa-solid fa-user user"></i></a>     
+        </div>
+        <div class="search-mobile">
+            <input type="" placeholder="Tìm kiếm sản phẩm..." class="search-mobile-class"  id="search-mobile-id" >
+        </div>
+        <header>
+            <div class="grid wide">
+                <div class="top">
+                    <div class="search">
+                        <div class="search__location">
+                        <i class="fa-solid fa-location-dot"></i>
+                    </div>
+                    <div class="search__">
+                        <div class="search__icon">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </div>
+                        <input type="text" name="" id="" placeholder="Tìm kiếm sản phẩm...">
+                        <div class="search__icon">
+                            <i class="fa-regular fa-camera"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="logo">
+                    <img src="./image/logo.png" alt="">
+                </div>
+                <div class="icon">
+                    <div class="heart">
+                        <a href="#"><i class="fa-solid fa-heart"></i></a>
+                        <div class="cout">
+                            <span>0</span>
+                        </div>
+                    </div>
+                    <div class="bag">
+                        <a href="#"><i class="fa-solid fa-bag-shopping"></i></a>
+                        <div class="cout">
+                            <span>0</span>
+                        </div>
+                    </div>
+                    <a href="#"><i class="fa-solid fa-user"></i></a>                    
+                </div>
+            </div>
+            <div class="navbar">
+                <ul class="navbar__list">
+                    <li class="navbar__list-item"><a href="#">Về chúng tôi</a></li>
+                    <li class="navbar__list-item"><a href="#">Bộ sưu tập<i class="fa-solid fa-caret-down"></i></a></li>
+                    <li class="navbar__list-item"><a href="#">Sản phẩm<i class="fa-solid fa-caret-down"></i> </a></li>
+                    <li class="navbar__list-item"><a href="#">Tin tức<i class="fa-solid fa-caret-down"></i></a></li>
+                    <li class="navbar__list-item"><a href="#">Dịch vụ<i class="fa-solid fa-caret-down"></i></a></li>
+                    <li class="navbar__list-item"><a href="#">Giá vàng hôm nay</a></li>
+                </ul>
+            </div>
+            <div class="grid wide banner">
+                <div class="row">
+                    <div class="col l-12 c-12">
+                        <div class="banner-image">
+                            <img src="image/banner/banner-dai-su.png" class="slide actives" alt="">
+                            <img src="image/banner/Banner-PC (3).webp" class="slide" alt="">
+                            <img src="image/banner/nhẫn  cưới KIM CƯƠNG (2).webp" class="slide" alt="">
+                            <img src="image/banner/Gemini_Generated_Image_ab4cy0ab4cy0ab4c.png" class="slide" alt="">
+                            <img src="image/banner/banner tag.jpg" class="slide" alt="">
+                            <img src="image/banner/summer-20_-01_1777972760_4396.webp" class="slide" alt="">
+                            <img src="image/banner/web-thiep-cuoi-pc_1766116179.webp" class="slide" alt="">
+                        </div>
+                        <div class="slide-dot">
+                            <div class="dot active-dot"></div>
+                            <div class="dot active-dot"></div>
+                            <div class="dot active-dot"></div>
+                            <div class="dot active-dot"></div>
+                            <div class="dot active-dot"></div>
+                            <div class="dot active-dot"></div>
+                            <div class="dot active-dot"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>  
+        </div>
+    </header>
+    <div class="grid wide product">
+        <div class="new-product">
+            <h3>Sản phẩm mới</h3>
+        </div>
+        <div class="row">
+            <div class="col l-3 c-6">
+                <div class="product__item">
+                    <div class="block-sell">
+                        <span>-10%</span>
+                    </div>
+                    <div class="product__item-image">
+                        <img class="img-main" src="./image/nhan/nhan1.jpg" alt="">
+                        <img class="img-hover" src="./image/nhan/phu1.jpg" alt="">  
+                    </div>
+                    <div class="product__item-title">
+                        <span>Nhẫn cầu hôn Vàng 14K đá Moissanite</span>
+                    </div>
+                    <div class="product__item-price">
+                        <span>13.189.500đ</span>
+                        <span class="price-sell">14,655,000đ</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col l-3 c-6">
+                <div class="product__item">
+                    <div class="block-sell">
+                        <span>-10%</span>
+                    </div>
+                    <div class="product__item-image">
+                        <img class="img-main" src="./image/nhan/nhan2.jpg" alt="">
+                        <img class="img-hover" src="./image/nhan/phu2.jpg" alt="">  
+                    </div>
+                    <div class="product__item-title">
+                        <span>Nhẫn cầu hôn Vàng 14K đá Moissanite</span>
+                    </div>
+                    <div class="product__item-price">
+                        <span>13.708.800đ</span>
+                        <span class="price-sell">15,232,000đ</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col l-3 c-6">
+                <div class="product__item">
+                    <div class="block-sell">
+                        <span>-10%</span>
+                    </div>       
+                    <div class="product__item-image">
+                        <img class="img-main" src="./image/nhan/nhan3.jpg" alt="">
+                        <img class="img-hover" src="./image/nhan/phu3.jpg" alt="">  
+                    </div>
+                    <div class="product__item-title">
+                        <span>Nhẫn cầu hôn Vàng 14K đá Moissanite</span>
+                    </div>
+                    <div class="product__item-price">
+                        <span>13.798.800đ</span>
+                        <span class="price-sell">15,332,000đ</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col l-3 c-6">
+                <div class="product__item">
+                    <div class="block-sell">
+                        <span>-10%</span>
+                    </div>                    
+                    <div class="product__item-image">
+                        <img class="img-main" src="./image/nhan/nhan4.jpg" alt="">
+                        <img class="img-hover" src="./image/nhan/phu4.jpg" alt="">  
+                    </div>
+                    <div class="product__item-title">
+                        <span>Nhẫn cầu hôn Vàng 14K đá Moissanite</span>
+                    </div>
+                    <div class="product__item-price">
+                        <span>14.350.500đ</span>
+                        <span class="price-sell">15,945,000đ</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="backgroud-to">
+        <div class="backgroud-to-1">
+            <img src="./image/nhan/backgroud-to-1 - ndino.jpg" alt="">
+            <div class="backgroud-info">
+                <span>NHẪN CẦU HÔN</span> <br>
+                <button>Xem ngay</button>
+            </div>
+        </div>
+        <div class="backgroud-to-2">
+            <img src="./image/nhan/backgraoud-to-2.jpg" alt="">
+            <div class="backgroud-info-2">
+                <span>TRANG SỨC</span> <br>
+                <button>Xem ngay</button>
+            </div>
+        </div>
+        <div class="backgroud-to-3">
+            <img src="./image/nhan/backgroud-to-3- nc.jpg" alt="">
+            <div class="backgroud-info-3">
+                <span>NHẪN CƯỚI</span> <br>
+                <button>Xem ngay</button>
+            </div>
+        </div>
+    </div>
+    <div class="title-line">
+        <span>Gợi ý dành riêng cho bạn</span>
+    </div>
+    <div class="grid wide product">
+        <div class="row">
+            <div class="col l-3 c-6">
+                <div class="product__item">
+                    <div class="block-sell">
+                        <span>-10%</span>
+                    </div>
+                    <div class="product__item-image">
+                        <img class="img-main" src="./image/goiy/nhan1.jpg" alt="">
+                        <img class="img-hover" src="./image/goiy/phu1.jpg" alt="">  
+                    </div>
+                    <div class="product__item-title">
+                        <span>Nhẫn cầu hôn Vàng 14K</span>
+                    </div>
+                    <div class="product__item-price">
+                        <span>9,829,000đ</span>
+                        <span class="price-sell">8.846.100 đ</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col l-3 c-6">
+                <div class="product__item">
+                    <div class="block-sell">
+                        <span>-10%</span>
+                    </div>
+                    <div class="product__item-image">
+                        <img class="img-main" src="./image/goiy/nhan2.jpg" alt="">
+                        <img class="img-hover" src="./image/goiy/phu2.jpg" alt="">  
+                    </div>
+                    <div class="product__item-title">
+                        <span>Nhẫn cưới Vàng 14K Kim cương</span>
+                    </div>
+                    <div class="product__item-price">
+                        <span>13,624,000đ</span>
+                        <span class="price-sell">12.261.600đ</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col l-3 c-6">
+                <div class="product__item">
+                    <div class="block-sell">
+                        <span>-10%</span>
+                    </div>       
+                    <div class="product__item-image">
+                        <img class="img-main-1" src="./image/goiy/nhan3.webp" alt="">
+                        <img class="img-hover" src="./image/goiy/phu3.webp" alt="">  
+                    </div>
+                    <div class="product__item-title">
+                        <span>Lắc Vàng 10K</span>
+                    </div>
+                    <div class="product__item-price">
+                        <span>5,921,000đ</span>
+                        <span class="price-sell">5.328.900đ</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col l-3 c-6">
+                <div class="product__item">
+                    <div class="block-sell">
+                        <span>-10%</span>
+                    </div>                    
+                    <div class="product__item-image">
+                        <img class="img-main" src="./image/goiy/nhan4.jpg" alt="">
+                        <img class="img-hover" src="./image/goiy/phu4.jpg" alt="">  
+                    </div>
+                    <div class="product__item-title">
+                        <span>Lắc tay Vàng 14K đá CZ</span>
+                    </div>
+                    <div class="product__item-price">
+                        <span>6,997,000đ</span>
+                        <span class="price-sell">6.297.300đ</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="grid wide">
+        <div class="policy">
+            <div class="row">
+                <div class="col l-12 c-12">
+                    <div class="row">
+                        <div class="col l-3 c-6">
+                            <div class="policy-item">
+                                <img src="./image/policy/1.jpg" alt="">
+                            </div>
+                        </div>
+                        <div class="col l-3 c-6">
+                            <div class="policy-item">
+                                <span>Chính sách thu đổi</span>
+                                <div class="block"></div>
+                            </div>
+                        </div>
+                        <div class="col l-3 c-6 right-img">
+                            <div class="policy-item  ">
+                                <img src="./image/policy/2.jpg" alt="">
+                            </div>
+                        </div>
+                        <div class="col l-3 c-6 ">
+                            <div class="policy-item ">
+                                <span>Chính sách bảo hành</span>
+                                <div class="block"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col l-12 c-12">
+                    <div class="row">
+                        <div class="col l-3 c-6 ">
+                            <div class="policy-item ">
+                                <span>Chính sách vận chuyển</span>
+                                <div class="block"></div>
+                            </div>
+                        </div>
+                        <div class="col l-3 c-6 left-img  ">
+                            <div class="policy-item ">
+                                <img src="./image/policy/3.jpg" alt="">
+                            </div>
+                        </div>
+                        <div class="col l-3 c-6">
+                            <div class="policy-item">
+                                <span>Hướng dẫn đo size tay</span>
+                                <div class="block"></div>
+                            </div>
+                        </div>
+                        <div class="col l-3 c-6">
+                            <div class="policy-item">
+                                <img src="./image/policy/4.jpg" alt="">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer class="grid wide footer">
+        <div class="row">
+            <div class="col l-4 c-12">
+                <div class="footer-info">
+                    <div class="footer-info-title">
+                        <span>GỌI MUA HÀNG (Phím 1) (8:00 - 22:00)</span>
+                    </div>
+                    <div class="footer-info-hotline">
+                        <span>1900.203.123</span>
+                    </div>
+                     <div class="footer-info-title">
+                        <span>GÓP Ý, KHIẾU NẠI (Phím 3) (8:00 - 21:00)</span>
+                    </div>
+                    <div class="footer-info-hotline">
+                        <span>1900.203.123</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col l-4 c-12">
+                <div class="store">
+                    <span>Hệ thống cửa hàng</span>
+                    <img src="./image/banner/Gemini_Generated_Image_g0owuug0owuug0ow.png" alt="">
+                </div>
+            </div>
+            <div class="col l-4 c-12">
+                <div class="store">
+                    <span>Các nền tảng khác</span>
+                    <img src="./image/banner/banner tag.jpg" alt="">
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="main.js"></script>
+</body>
+</html>
